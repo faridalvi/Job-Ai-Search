@@ -1,0 +1,9 @@
+node_modules
+dist
+dist.zip
+*.log
+.DS_Store
+.vite
+coverage
+.env
+.env.local

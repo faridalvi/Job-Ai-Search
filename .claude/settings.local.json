@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm -v)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(grep -oE \"async function [a-zA-Z0-9_]*\\\\\\([a-zA-Z0-9_,]*\\\\\\)\\\\{const [a-z]+=\" dist/assets/chunk-D8KhOxrZ.js)",
+      "Bash(grep -oE \"\\(async \\)?function pt\\\\\\([^\\)]*\\\\\\)\\\\{.{0,400}\" dist/assets/chunk-D8KhOxrZ.js)"
+    ]
+  }
+}
